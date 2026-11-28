@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-28T05:53:49.019494+00:00",
+  "updated": "2026-11-28T19:26:46.083751+00:00",
   "trending": [
+    {
+      "id": 1480665,
+      "title": "The Hunchback, Soul of Paris",
+      "rating": 6.926,
+      "votes": 27,
+      "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "poster": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "release": "2026-11-27"
+    },
     {
       "id": 1153576,
       "title": "Street Fighter",
-      "rating": 6.224,
-      "votes": 315,
+      "rating": 6.248,
+      "votes": 331,
       "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
       "poster": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/3BBjkQmdGacKYZtpmK2vIfuDmON.jpg",
       "release": "2026-10-13"
-    },
-    {
-      "id": 1480665,
-      "title": "The Hunchback, Soul of Paris",
-      "rating": 7.5,
-      "votes": 14,
-      "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "poster": "https://image.tmdb.org/t/p/w500/3dHSDFEyUsjwRldplaRGygC5zkJ.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/fILFJb7okqkNdzAataH4CxywwZX.jpg",
-      "release": "2026-11-27"
     },
     {
       "id": 1003596,
@@ -32,74 +32,34 @@
       "release": "2026-12-16"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "rating": 7.739,
-      "votes": 401,
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
-      "release": "2026-11-18"
-    },
-    {
-      "id": 1458300,
-      "title": "The Mosquito Bowl",
-      "rating": 7.582,
-      "votes": 55,
-      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "poster": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "release": "2026-10-29"
-    },
-    {
-      "id": 1538497,
-      "title": "Hexed",
-      "rating": 5.939,
-      "votes": 33,
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
-      "release": "2026-11-25"
-    },
-    {
-      "id": 1280115,
-      "title": "Way of the Warrior Kid",
-      "rating": 7.527,
-      "votes": 55,
-      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
-      "poster": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "release": "2026-11-24"
-    },
-    {
-      "id": 969681,
-      "title": "Spider-Man: Brand New Day",
-      "rating": 8.453,
-      "votes": 7165,
-      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "release": "2026-07-29"
-    },
-    {
       "id": 1368337,
       "title": "The Odyssey",
-      "rating": 8.028,
-      "votes": 5553,
+      "rating": 8.027,
+      "votes": 5581,
       "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
       "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
       "release": "2026-07-15"
     },
     {
-      "id": 1506401,
-      "title": "The Child",
-      "rating": 7.0,
-      "votes": 1,
-      "overview": "The story of Mariaje and Nicasio, the mother and grandfather of one of the children who died in a gas explosion in a town in the Basque Country in October 1980. On a journey marked by unexpected emotions, Mariaje and Nicasio search for - and find - their own unique way to overcome their loss.",
-      "poster": "https://image.tmdb.org/t/p/w500/OnWBxkc0QVVhrFbIrfSQsZfuyr.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/kkierrbus8z4QpsexmSg8QSKqak.jpg",
-      "release": "2026-11-13"
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "rating": 7.727,
+      "votes": 416,
+      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "release": "2026-11-18"
+    },
+    {
+      "id": 969681,
+      "title": "Spider-Man: Brand New Day",
+      "rating": 8.5,
+      "votes": 7173,
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "release": "2026-07-29"
     },
     {
       "id": 1170608,
@@ -114,12 +74,52 @@
     {
       "id": 1195803,
       "title": "Wicker",
-      "rating": 7.583,
-      "votes": 84,
+      "rating": 7.506,
+      "votes": 86,
       "overview": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
       "poster": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/r4DTGm1f1r23cyjRJ5kFMh7qYlj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "release": "2026-10-21"
+    },
+    {
+      "id": 1538497,
+      "title": "Hexed",
+      "rating": 6.276,
+      "votes": 38,
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "poster": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/wdjW11Tp4w9EfDBxbjyBJvDVHDA.jpg",
+      "release": "2026-11-25"
+    },
+    {
+      "id": 1269325,
+      "title": "Drishyam: The Conclusion",
+      "rating": 7.9,
+      "votes": 18,
+      "overview": "Years after outsmarting the police, Vijay Salgaonkar's past resurfaces when a new evidence threatens to expose his secret. As the investigation reopens, he must outwit the system once again to save his family.",
+      "poster": "https://image.tmdb.org/t/p/w500/6IEboqn0dKnUbu1AlWPuXLzgEtu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/slSC0xYHynkHAwIdLPqfW9Blcow.jpg",
+      "release": "2026-10-02"
+    },
+    {
+      "id": 1458300,
+      "title": "The Mosquito Bowl",
+      "rating": 7.47,
+      "votes": 67,
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "poster": "https://image.tmdb.org/t/p/w500/uxYs0bNTF4XzM8LThJk2x3AJ0Iv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "release": "2026-10-29"
+    },
+    {
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "rating": 8.549,
+      "votes": 263,
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
+      "release": "2026-10-16"
     }
   ],
   "popular": [
@@ -127,7 +127,7 @@
       "id": 1726,
       "title": "Iron Man",
       "rating": 7.669,
-      "votes": 29302,
+      "votes": 29310,
       "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
       "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
@@ -144,30 +144,30 @@
       "release": "2024-06-26"
     },
     {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "rating": 8.028,
-      "votes": 5548,
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "release": "2026-07-15"
-    },
-    {
       "id": 1300968,
       "title": "The Hunger Games: Sunrise on the Reaping",
-      "rating": 7.763,
-      "votes": 395,
+      "rating": 7.7,
+      "votes": 409,
       "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
       "release": "2026-11-18"
     },
     {
+      "id": 1368337,
+      "title": "The Odyssey",
+      "rating": 8.0,
+      "votes": 5570,
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "release": "2026-07-15"
+    },
+    {
       "id": 969681,
       "title": "Spider-Man: Brand New Day",
-      "rating": 8.454,
-      "votes": 7155,
+      "rating": 8.453,
+      "votes": 7171,
       "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "poster": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
@@ -176,8 +176,8 @@
     {
       "id": 1263337,
       "title": "Heart of the Beast",
-      "rating": 7.894,
-      "votes": 1269,
+      "rating": 7.901,
+      "votes": 1282,
       "overview": "After a harrowing plane crash, Special Forces officer James Belmont and his combat dog, Odin, find themselves stranded deep in the Alaskan wilderness. Together, they are forced into a brutal fight for survival against the elements.",
       "poster": "https://image.tmdb.org/t/p/w500/6sYemVUn79UPKz1ZsSG6kPU4RVy.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
@@ -196,8 +196,8 @@
     {
       "id": 1400837,
       "title": "Other Mommy",
-      "rating": 6.555,
-      "votes": 639,
+      "rating": 6.567,
+      "votes": 646,
       "overview": "Young Bela forms a relationship with a sinister entity in her home that looks uncannily like her own mother, drawing her into a terrifying and increasingly dark world.",
       "poster": "https://image.tmdb.org/t/p/w500/fGRNCssTRrhYZxNzykGGCoMsAVq.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/smZ8BT4Vzw4iCEppTLCnN8jNYtn.jpg",
@@ -207,7 +207,7 @@
       "id": 1423191,
       "title": "Resident Evil",
       "rating": 7.521,
-      "votes": 2602,
+      "votes": 2619,
       "overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
       "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
@@ -217,7 +217,7 @@
       "id": 1058424,
       "title": "Hope",
       "rating": 6.9,
-      "votes": 794,
+      "votes": 797,
       "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
       "poster": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
@@ -248,8 +248,8 @@
     {
       "id": 1560520,
       "title": "Batman: Knightfall Part 1: Knightfall",
-      "rating": 9.084,
-      "votes": 516,
+      "rating": 9.078,
+      "votes": 517,
       "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
       "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
@@ -268,8 +268,8 @@
     {
       "id": 1007757,
       "title": "Swapped",
-      "rating": 8.827,
-      "votes": 2317,
+      "rating": 8.828,
+      "votes": 2318,
       "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
       "poster": "https://image.tmdb.org/t/p/w500/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
@@ -299,7 +299,7 @@
       "id": 278,
       "title": "The Shawshank Redemption",
       "rating": 8.735,
-      "votes": 31952,
+      "votes": 31955,
       "overview": "Imprisoned in the 1940s for the double murder of his wife and her lover, upstanding banker Andy Dufresne begins a new life at the Shawshank prison, where he puts his accounting skills to work for an amoral warden. During his long stretch in prison, Dufresne comes to be admired by the other inmates -- including an older prisoner named Red -- for his integrity and unquenchable sense of hope.",
       "poster": "https://image.tmdb.org/t/p/w500/9cqNxx0GxF0bflZmeSMuL5tnGzr.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
@@ -308,7 +308,7 @@
     {
       "id": 1621552,
       "title": "Facing El Chapo",
-      "rating": 8.732,
+      "rating": 8.7,
       "votes": 1004,
       "overview": "Two Mexican officers must survive the final hours of their shift after crossing a ruthless cartel boss.",
       "poster": "https://image.tmdb.org/t/p/w500/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
@@ -318,8 +318,8 @@
     {
       "id": 238,
       "title": "The Godfather",
-      "rating": 8.689,
-      "votes": 24064,
+      "rating": 8.69,
+      "votes": 24071,
       "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
       "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
@@ -329,26 +329,16 @@
       "id": 687163,
       "title": "Project Hail Mary",
       "rating": 8.616,
-      "votes": 9055,
+      "votes": 9058,
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "poster": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
       "release": "2026-03-15"
     },
     {
-      "id": 1232449,
-      "title": "Young Hearts",
-      "rating": 8.563,
-      "votes": 340,
-      "overview": "14-year-old Elias increasingly feels like an outsider in his village. When he meets his new neighbour of the same age, Alexander, Elias is confronted with his burgeoning sexuality.",
-      "poster": "https://image.tmdb.org/t/p/w500/iGCtYxfuvXfy0BD5m6p7vKuPOxS.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w500/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-      "release": "2024-10-26"
-    },
-    {
       "id": 389,
       "title": "12 Angry Men",
-      "rating": 8.577,
+      "rating": 8.578,
       "votes": 10645,
       "overview": "The defense and the prosecution have rested and the jury is filing into the jury room to decide if a young Spanish-American is guilty or innocent of murdering his father. What begins as an open and shut case soon becomes a mini-drama of each of the jurors' prejudices and preconceptions about the trial, the accused, and each other.",
       "poster": "https://image.tmdb.org/t/p/w500/zhG3vKWyDRaZYoaww1UVAi29T9h.jpg",
@@ -359,11 +349,21 @@
       "id": 240,
       "title": "The Godfather Part II",
       "rating": 8.574,
-      "votes": 14672,
+      "votes": 14675,
       "overview": "In the continuing saga of the Corleone crime family, a young Vito Corleone grows up in Sicily and in 1910s New York. In the 1950s, Michael Corleone attempts to expand the family business into Las Vegas, Hollywood and Cuba.",
       "poster": "https://image.tmdb.org/t/p/w500/8a1lJs7mFyGhGhZZDT1azJUoQiZ.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w500/kGzFbGhp99zva6oZODW5atUtnqi.jpg",
       "release": "1974-12-20"
+    },
+    {
+      "id": 424,
+      "title": "Schindler's List",
+      "rating": 8.571,
+      "votes": 18247,
+      "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+      "poster": "https://image.tmdb.org/t/p/w500/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w500/zb6fM1CX41D9rF9hdgclu0peUmy.jpg",
+      "release": "1993-12-15"
     }
   ]
 }
